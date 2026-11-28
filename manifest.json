@@ -1,0 +1,16 @@
+{
+  "id": "frikimusic-neon-spectrum",
+  "name": "FrikiMusic Neon Spectrum",
+  "version": "1.0.1",
+  "description": "Visualizador de espectro neón para FrikiMusic. Configura el modo spectrum, la sensibilidad, la densidad de barras y el color principal.",
+  "publisher": "jv8784815-ctrl",
+  "category": "visualizer",
+  "capabilities": [
+    "visualizer",
+    "spectrum",
+    "audio-visualization"
+  ],
+  "endpoints": {
+    "preset": "presets/neon-spectrum.json"
+  }
+}
